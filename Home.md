@@ -22,4 +22,4 @@ El día 20 de Agosto de 2020 a las 6:43 PM se activaron los servidores de Django
 
 En cuanto a la interacción con el API REST, recuerde que puede seguir las instrucciones del enlace que contiene la documentación de Postman.
 
-Dado que esta máquina virtual hace parte de una intranet que no es accesible desde internet, para poder interactuar con la aplicación o con el API deberá establecer una configuración de un proxy que intermedie el tráfico. El proxy que se utilizará tiene la dirección connect.virtual.uniandes.edu.co y escucha en el puerto 443.
+**Nota importante:** Dado que esta máquina virtual hace parte de una intranet que no es accesible desde internet, para poder interactuar con la aplicación o con el API deberá establecer una configuración de un proxy que intermedie el tráfico. El proxy que se utilizará tiene la dirección connect.virtual.uniandes.edu.co y escucha en el puerto 443.
