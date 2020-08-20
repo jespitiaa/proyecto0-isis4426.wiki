@@ -4,7 +4,8 @@ Por Juan Sebastián Espitia Acero
 ## API
 Para desarrollar el API RESTful que expone el backend del proyecto se desarrolló un proyecto de Django que implementa la librería Django Rest Framework. Este API cuenta con un modelo para los eventos, y para los usuarios se utiliza el modelo predeterminado de Django. En cuanto a las vistas, se creó una vista de tipo Función para crear un usuario y una serie de vistas basadas en el modelo del Evento. 
 
-El servidor de backend ofrece la url /api para acceder a los endpoints del REST. Para ver el detalle de las peticiones que puede realizar en este API, consulte la siguiente url: !(https://documenter.getpostman.com/view/12430484/T1LTf4sA?version=latest)[https://documenter.getpostman.com/view/12430484/T1LTf4sA?version=latest].
+El servidor de backend ofrece la url /api para acceder a los endpoints del REST. Para ver el detalle de las peticiones que puede realizar en este API, consulte la siguiente url: [https://documenter.getpostman.com/view/12430484/T1LTf4sA?version=latest](https://documenter.getpostman.com/view/12430484/T1LTf4sA?version=latest).
+
 
 Este servidor se ejecuta sobre la máquina virtual alojada para el curso de Desarrollo de Soluciones Cloud (con la dirección ip 172.24.98.89) y se sirve sobre el puerto 8080 ejecutando el comando `python manage.py runserver 0.0.0.0:8080`.
 
