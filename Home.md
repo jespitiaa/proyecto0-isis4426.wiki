@@ -18,7 +18,7 @@ La aplicación web de eventos para la empresa ABC se realizó en el framework Re
 Este servidor se ejecuta sobre la máquina virtual alojada para el curso de Desarrollo de Soluciones Cloud (con la dirección ip 172.24.98.89) y se sirve sobre el puerto 3000 ejecutando el comando `npm start`.
 
 ## Acceso a la aplicación
-El día 20 de Agosto de 2020 a las 6:43 PM se activaron los servidores de Django y React que alojan la aplicación web. Para interactuar con la aplicación puede ingresar a la dirección [http://172.24.98.89:3000/](http://172.24.98.89:3000/login). 
+El día 20 de Agosto de 2020 a las 6:43 PM se activaron los servidores de Django y React que alojan la aplicación web haciendo uso de nohup y pm2 respectivamente. Para interactuar con la aplicación puede ingresar a la dirección [http://172.24.98.89:3000/](http://172.24.98.89:3000/login). 
 
 En cuanto a la interacción con el API REST, recuerde que puede seguir las instrucciones del enlace que contiene la documentación de Postman.
 
